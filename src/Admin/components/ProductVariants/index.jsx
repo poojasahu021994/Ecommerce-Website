@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { FiX } from "react-icons/fi";
 
 const ALL_VALUES = {
@@ -15,7 +15,7 @@ const ProductVariants = () => {
   const [values, setValues] = useState({});
   const [showSelector, setShowSelector] = useState(null);
 
-  const [newValue, setNewValue] = useState(""); // Add New Size/Color
+  const [newValue, setNewValue] = useState(""); 
 
   // ADD OPTION COLOR/SIZE/MATERIAL
   const handleAddOption = (type) => {

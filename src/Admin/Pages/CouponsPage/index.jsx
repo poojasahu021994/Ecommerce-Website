@@ -9,15 +9,13 @@ const CouponsPage = () => {
 
   return (
     <>
-    <AdminSidebar/>
+      <AdminSidebar />
       <AdminHeader />
-    
-    <div className="mt-16">
-
-      <AddCoupon editingCoupon={editingCoupon} setEditingCoupon={setEditingCoupon} />
-      <CouponList setEditingCoupon={setEditingCoupon} />
-    </div>
-     </>
+      <div className="mt-16">
+        <AddCoupon editingCoupon={editingCoupon} setEditingCoupon={setEditingCoupon} />
+        <CouponList setEditingCoupon={setEditingCoupon} />
+      </div>
+    </>
   );
 };
 

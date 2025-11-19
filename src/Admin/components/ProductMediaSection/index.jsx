@@ -1,8 +1,8 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import MediaModal from "../MediaModal";
 
 const ProductMediaSection = () => {
-  const [mediaList, setMediaList] = useState([]); 
+  const [mediaList, setMediaList] = useState([]);
   const [openModal, setOpenModal] = useState(false);
 
   return (
@@ -52,7 +52,7 @@ const ProductMediaSection = () => {
         <MediaModal
           onClose={() => setOpenModal(false)}
           onDone={(imgs) => {
-            setMediaList(imgs); // MULTIPLE IMAGES SAVE
+            setMediaList(imgs);
             setOpenModal(false);
           }}
         />

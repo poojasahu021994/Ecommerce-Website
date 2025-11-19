@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 
 const ForgotPassword = () => {
@@ -15,7 +15,7 @@ const ForgotPassword = () => {
     <div className="min-h-screen flex items-center justify-center bg-linear-to-br from-purple-400 via-blue-300 to-teal-700">
 
       <div className="w-full max-w-lg bg-white shadow-xl rounded-2xl p-10">
-        
+
         {/* Logo */}
         <div className="flex justify-center mb-4">
           <img

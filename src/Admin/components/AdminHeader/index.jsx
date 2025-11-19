@@ -4,7 +4,6 @@ import { useLocation } from "react-router-dom";
 const AdminHeader = () => {
   const location = useLocation();
 
-  // Route → Title mapping (MATCHING YOUR SIDEBAR)
   const pageTitles = {
     "/admin": "Dashboard",
     "/admin/addproduct": "Add Product",

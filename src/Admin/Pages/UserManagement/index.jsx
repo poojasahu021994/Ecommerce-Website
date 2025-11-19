@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { FaEdit, FaTrash } from "react-icons/fa";
 import AdminSidebar from "../../components/AdminSidebar";
 import AdminHeader from "../../components/AdminHeader";
@@ -23,7 +23,7 @@ const UserManagement = () => {
   const [page, setPage] = useState(1);
   const perPage = 5;
 
-  // FILTER LOGIC (array of object me hi)
+  // FILTER LOGIC
   const filtered = users.filter((u) =>
     Object.values(u)
       .join(" ")
@@ -225,11 +225,10 @@ const UserManagement = () => {
                 <button
                   key={i}
                   onClick={() => setPage(i + 1)}
-                  className={`px-3 py-1 rounded-md ${
-                    page === i + 1
+                  className={`px-3 py-1 rounded-md ${page === i + 1
                       ? "bg-teal-600 text-white"
                       : "border hover:bg-gray-200"
-                  }`}
+                    }`}
                 >
                   {i + 1}
                 </button>

@@ -9,7 +9,7 @@ const ChangePassword = () => {
     confirmPassword: "",
   });
 
-  const adminPassword = localStorage.getItem("adminPassword") || "admin123"; 
+  const adminPassword = localStorage.getItem("adminPassword") || "admin123";
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
@@ -39,57 +39,57 @@ const ChangePassword = () => {
   };
 
   return (
-     <>
-    <AdminSidebar/>
+    <>
+      <AdminSidebar />
       <AdminHeader />
-    
-    <div className="mt-16 bg-white p-6 shadow rounded">
- 
-      <h2 className="text-xl font-semibold mb-4">Change Password</h2>
 
-      <form onSubmit={handleSubmit} className="space-y-4">
+      <div className="mt-16 bg-white p-6 shadow rounded">
 
-        <div>
-          <label>Old Password</label>
-          <input
-            type="password"
-            name="oldPassword"
-            value={form.oldPassword}
-            onChange={handleChange}
-            className="w-full border border-gray-300 outline-none p-2 rounded"
-            required
-          />
-        </div>
+        <h2 className="text-xl font-semibold mb-4">Change Password</h2>
 
-        <div>
-          <label>New Password</label>
-          <input
-            type="password"
-            name="newPassword"
-            value={form.newPassword}
-            onChange={handleChange}
-            className="w-full border border-gray-300 outline-none p-2 rounded"
-            required
-          />
-        </div>
+        <form onSubmit={handleSubmit} className="space-y-4">
 
-        <div>
-          <label>Confirm Password</label>
-          <input
-            type="password"
-            name="confirmPassword"
-            value={form.confirmPassword}
-            onChange={handleChange}
-            className="w-full border border-gray-300 outline-none p-2 rounded"
-            required
-          />
-        </div>
+          <div>
+            <label>Old Password</label>
+            <input
+              type="password"
+              name="oldPassword"
+              value={form.oldPassword}
+              onChange={handleChange}
+              className="w-full border border-gray-300 outline-none p-2 rounded"
+              required
+            />
+          </div>
 
-        <button className="bg-teal-700 text-white px-4 py-2 rounded">
-          Update Password
-        </button>
-      </form>
-    </div>
+          <div>
+            <label>New Password</label>
+            <input
+              type="password"
+              name="newPassword"
+              value={form.newPassword}
+              onChange={handleChange}
+              className="w-full border border-gray-300 outline-none p-2 rounded"
+              required
+            />
+          </div>
+
+          <div>
+            <label>Confirm Password</label>
+            <input
+              type="password"
+              name="confirmPassword"
+              value={form.confirmPassword}
+              onChange={handleChange}
+              className="w-full border border-gray-300 outline-none p-2 rounded"
+              required
+            />
+          </div>
+
+          <button className="bg-teal-700 text-white px-4 py-2 rounded">
+            Update Password
+          </button>
+        </form>
+      </div>
     </>
   );
 };

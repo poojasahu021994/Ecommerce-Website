@@ -11,13 +11,6 @@ const AddCoupon = ({ editingCoupon, setEditingCoupon }) => {
     status: "active",
   });
 
-  // For Editing
-  // useEffect(() => {
-  //   if (editingCoupon) setForm(editingCoupon);
-  // }, [editingCoupon]);
-
-  
-
   // Save Coupon
   useEffect(() => {
   if (editingCoupon) {
@@ -26,7 +19,7 @@ const AddCoupon = ({ editingCoupon, setEditingCoupon }) => {
       type: editingCoupon.type,
       value: editingCoupon.value.toString(),
       minOrder: editingCoupon.minOrder.toString(),
-      expiry: editingCoupon.expiry, // yyyy-mm-dd
+      expiry: editingCoupon.expiry, 
       status: editingCoupon.status,
       id: editingCoupon.id,
     });
@@ -165,7 +158,7 @@ const handleSubmit = (e) => {
     </div>
   </div>
 
-  {/* Submit Button (full width bottom) */}
+  {/* Submit Button */}
   <button type="submit" className="bg-teal-700 text-white px-4 py-2 rounded">
     {editingCoupon ? "Update Coupon" : "Add Coupon"}
   </button>

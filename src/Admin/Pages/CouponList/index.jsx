@@ -8,7 +8,7 @@ const CouponList = ({ setEditingCoupon }) => {
     if (window.confirm("Delete this coupon?")) {
       const updated = coupons.filter((c) => c.id !== id);
       saveCoupons(updated);
-      window.location.reload(); // refresh table
+      window.location.reload();
     }
   };
 
@@ -47,7 +47,7 @@ const CouponList = ({ setEditingCoupon }) => {
                   {/* EDIT BUTTON */}
                   <button
                     onClick={() => setEditingCoupon(c)}
-                    className="text-blue-600 hover:text-blue-800 transition"
+                    className="text-blue-600 transition"
                     title="Edit"
                   >
                     <MdEdit size={18} />
@@ -56,7 +56,7 @@ const CouponList = ({ setEditingCoupon }) => {
                   {/* DELETE BUTTON */}
                   <button
                     onClick={() => deleteCoupon(c.id)}
-                    className="text-red-600 hover:text-red-800 transition"
+                    className="text-red-600 transition"
                     title="Delete"
                   >
                     <MdDelete size={18} />

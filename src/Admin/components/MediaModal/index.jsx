@@ -3,7 +3,7 @@ import React, { useState } from "react";
 const MediaModal = ({ onClose, onDone }) => {
   const [files, setFiles] = useState([]);
   const [loading, setLoading] = useState(false);
-  const [selected, setSelected] = useState([]); // stores only URLs
+  const [selected, setSelected] = useState([]); 
 
   const handleUploadFile = (e) => {
     const file = e.target.files[0];
@@ -66,12 +66,10 @@ const MediaModal = ({ onClose, onDone }) => {
                   ? "border-blue-600 bg-blue-50"
                   : "border-gray-300"
               }`}
-              onClick={() => toggleSelect(f.url)}
-            >
+              onClick={() => toggleSelect(f.url)}>
               <img
                 src={f.url}
-                className="w-full h-32 object-cover rounded-md"
-              />
+                className="w-full h-32 object-cover rounded-md"/>
               <p className="text-xs mt-2 truncate">{f.name}</p>
             </div>
           ))}
@@ -88,8 +86,7 @@ const MediaModal = ({ onClose, onDone }) => {
         <div className="absolute bottom-5 right-5 flex gap-3">
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-gray-200 rounded-md text-sm"
-          >
+            className="px-4 py-2 bg-gray-200 rounded-md text-sm">
             Cancel
           </button>
 
@@ -100,8 +97,7 @@ const MediaModal = ({ onClose, onDone }) => {
               selected.length
                 ? "bg-blue-600 text-white"
                 : "bg-gray-300 text-gray-500 cursor-not-allowed"
-            }`}
-          >
+            }`}>
             Done
           </button>
         </div>

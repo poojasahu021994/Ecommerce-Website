@@ -16,7 +16,7 @@ const AdminSidebar = () => {
 
   const menuItems = [
     { title: "Dashboard", path: "/admin", icon: <FaHome /> },
-     { title: "Orders", path: "/admin/orders", icon: <FaList /> },
+    { title: "Orders", path: "/admin/orders", icon: <FaList /> },
     { title: "Add Product", path: "/admin/addproduct", icon: <FaBox /> },
     { title: "Product List", path: "/admin/productlist", icon: <FaList /> },
     { title: "File Management", path: "/admin/filemanager", icon: <FaFolder /> },
@@ -39,13 +39,10 @@ const AdminSidebar = () => {
               end={item.path === "/admin"}
               className={({ isActive }) =>
                 `flex items-center gap-3 px-4 py-2 rounded-md text-[15px] font-medium
-                  ${
-                    isActive
-                      ? "bg-teal-700 text-white shadow"
-                      : "text-white hover:bg-teal-700"
-                  }`
-              }
-            >
+                  ${isActive
+                  ? "bg-teal-700 text-white shadow"
+                  : "text-white hover:bg-teal-700"
+                }`}>
               <span className="text-[1rem]">{item.icon}</span>
               <span className="text-[0.9rem]">{item.title}</span>
             </NavLink>
@@ -78,13 +75,10 @@ const AdminSidebar = () => {
                   to="/admin/settings/password"
                   className={({ isActive }) =>
                     `block px-2 py-1 rounded text-sm
-                      ${
-                        isActive
-                          ? "bg-teal-700 text-white"
-                          : "text-gray-300 hover:text-white hover:bg-teal-700"
-                      }`
-                  }
-                >
+                      ${isActive
+                      ? "bg-teal-700 text-white"
+                      : "text-gray-300 hover:text-white hover:bg-teal-700"
+                    }`}>
                   Change Password
                 </NavLink>
               </li>
@@ -94,23 +88,17 @@ const AdminSidebar = () => {
                   to="/admin/settings/website"
                   className={({ isActive }) =>
                     `block px-2 py-1 rounded text-sm
-                      ${
-                        isActive
-                          ? "bg-teal-700 text-white"
-                          : "text-gray-300 hover:text-white hover:bg-teal-700"
-                      }`
-                  }
-                >
+                      ${isActive
+                      ? "bg-teal-700 text-white"
+                      : "text-gray-300 hover:text-white hover:bg-teal-700"
+                    }`}>
                   Website Settings
                 </NavLink>
               </li>
-
             </ul>
           )}
         </li>
-
       </ul>
-
     </div>
   );
 };

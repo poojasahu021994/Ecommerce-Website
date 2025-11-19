@@ -14,7 +14,7 @@ const AddProducts = () => {
       {/* TWO COLUMN GRID */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
 
-        {/* LEFT SIDE (2/3) */}
+        {/* LEFT SIDE */}
         <div className="lg:col-span-2 space-y-4">
           
           {/* TITLE SECTION */}
@@ -69,7 +69,7 @@ const AddProducts = () => {
           <ProductVariants/>
         </div>
 
-        {/* RIGHT SIDE (1/3) */}
+        {/* RIGHT SIDE */}
         <div className="space-y-6">
 
           {/* STATUS */}
