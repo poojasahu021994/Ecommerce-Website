@@ -12,6 +12,7 @@ import WebsiteSettings from "../Admin/components/WebsiteSettings/index.jsx";
 import ProductList from "../Admin/Pages/ProductList/index.jsx";
 import FileManagement from "../Admin/Pages/FileManagement/index.jsx";
 import OrderList from "../Admin/Pages/OrderList/index.jsx";
+import OrderDetails from "../Admin/components/OrderDetalis/index.jsx";
 
 const AdminRoutes = () => {
   const isLoggedIn = localStorage.getItem("adminToken");
@@ -46,6 +47,7 @@ const AdminRoutes = () => {
           <Route path="productlist" element={<ProductList />} />
           <Route path="filemanager" element={<FileManagement />} />
           <Route path="orders" element={<OrderList/>} />
+          <Route path="ordersdetails/:id" element={<OrderDetails />} />
 
         </Route>
 
